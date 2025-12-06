@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="nav.css">
+  </head>
+  <body>
+    <!-- Heading which containing nav bar -->
+    <header class="header">
+      <a href="#" class="logo">Portfolio</a>
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <!-- <a href="#Hobbies">Hobbies</a> -->
+        <a href="#feedback">Feedback</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Home Page -->
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Shreyas Jayeshkumar Patel</h1>
+        <h3>And I am a <span class="multiple-text">Software Engineer</span></h3>
+        <p>
+I am a versatile Full Stack Developer with a robust technical foundation that spans the MERN stack, the .NET Core ecosystem, and the Java Spring Framework. My portfolio reflects a strong ability to build end-to-end solutions, ranging from interactive frontend tools like the Resume Maker Web App and Code Snippet Manager to complex, enterprise-grade backend systems found in my GPURental and Staff Management projects. With deep expertise in managing diverse databases—including MongoDB, MySQL, and SQL Server—and a knack for integrating cutting-edge AI technologies, I focus on creating scalable, efficient, and user-centric applications that solve real-world problems.        </p>
+        <div class="social-media">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+        <a href="./assets/cv.pdf" class="btn">Download CV</a>
+      </div>
+
+      <div class="home-img">
+        <img src="images/MyImage.jpg" alt="" />
+      </div>
+    </section>
+
+    <!-- About Me Page -->
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="images/MyImage.jpg" alt="" />
+      </div>
+      <div class="about-content">
+        <h3 class="heading">About <span>Me</span></h3>
+        <h3>Full-Stack Web Developer!</h3>
+        <p>
+My development philosophy centers on merging performance with intelligent innovation. I specialize in architecting secure, multi-role platforms, as showcased in the GPURental marketplace where I successfully integrated Google Gemini AI to power natural language search and dynamic pricing. Whether I am utilizing ASP.NET Core for structured resource planning in Staff Management, building CRUD-heavy systems with Java Spring Boot, or crafting seamless user interfaces with React.js, I am committed to writing clean, maintainable code. My diverse project experience demonstrates not just coding proficiency, but a comprehensive understanding of how to engineer modern, data-driven web solutions.        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </section>
+
+    <!-- Skills Page -->
+    <section class="skills" id="skills">
+      <h2 class="heading">My <span>Skills</span></h2>
+      <div class="skills-container">
+        <div class="skills-box">
+          <i class="fas fa-code"></i>
+          <h3>Frontend Dev</h3>
+          <p>
+            Expertise in building responsive UIs using React.js, HTML5, CSS3, and Bootstrap.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="skills-box">
+          <i class="fas fa-code"></i>
+          <h3>Backend Dev</h3>
+          <p>
+            Building robust server-side logic with Node.js, Express.js, and ASP.NET Core.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="skills-box">
+          <i class="fas fa-code"></i>
+          <h3>Database Management</h3>
+          <p>
+            Proficient in handling data with MongoDB (NoSQL), MySQL, and SQL Server.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="skills-box">
+          <i class="fas fa-code"></i>
+          <h3>.NET Development</h3>
+          <p>
+            Developing enterprise apps using C#, ASP.NET Core MVC, and Entity Framework.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="skills-box">
+          <i class="fas fa-code"></i>
+          <h3>Java Spring Boot</h3>
+          <p>
+            Creating scalable applications with Java, Spring Boot, and Thymeleaf.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="skills-box">
+          <i class="fas fa-code"></i>
+          <h3>AI Integration</h3>
+          <p>
+            Integrating Large Language Models (LLMs) like Google Gemini into web apps.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Page -->
+    <section class="projects" id="projects">
+      <h2 class="heading">My <span>Projects</span></h2>
+      <div class="projects-container">
+        <div class="project-box">
+          <img src="images/coding.png" alt="" />
+          <div class="projects-layer">
+            <h4>My Portfolio</h4>
+            <p>My own personal informational website.</p>
+            <a href="https://github.com/ShreyasPatel2404/MyPortfolio"
+              ><i class="fas fa-external-link-alt"></i
+            ></a>
+          </div>
+        </div>
+        <div class="project-box">
+          <img src="images/port1.jpg" alt="" />
+          <div class="projects-layer">
+            <h4>Code Snippet Manager</h4>
+            <p>JavaScript, HTML5, CSS3 using these technologies.</p>
+            <a href="https://github.com/ShreyasPatel2404/Code-Snippet-Manager"
+            ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="project-box">
+            <img src="images/port5.jpg" alt="" />
+            <div class="projects-layer">
+              <h4>Staff Management</h4>
+              <p>ASP.NET Core, Bootstrap, MVC based application. </p>
+              <a href="https://github.com/ShreyasPatel2404/StaffManagement"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        <div class="project-box">
+          <img src="images/port4.jpg" alt="" />
+          <div class="projects-layer">
+            <h4>Employee Management</h4>
+            <p>Java, Spring Boot, MySQL ,Thymeleaf using these technologies. </p>
+            <a href="https://github.com/ShreyasPatel2404/springboot-mvc-crud-template"
+              ><i class="fas fa-external-link-alt"></i
+            ></a>
+          </div>
+        </div>
+        <div class="project-box">
+          <img src="images/port2.jpg" alt="" />
+          <div class="projects-layer">
+            <h4>GPURental</h4>
+            <p>ASP.NET Core, SQL Server, Entity Framework, Gemini AI, Bootstrap using these technologies</p>
+            <a href="https://github.com/ShreyasPatel2404/GPURental"
+              ><i class="fas fa-external-link-alt"></i
+            ></a>
+          </div>
+        </div>
+        <div class="project-box">
+          <img src="images/port3.jpg" alt="" />
+          <div class="projects-layer">
+            <h4>Resume Maker Web App</h4>
+            <p> React.js, Node.js, Express.js, MongoDB using these technologies.</p>
+            <a href="https://github.com/ShreyasPatel2404/Resume-Maker"
+              ><i class="fas fa-external-link-alt"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- Feedback Page -->
+    <section class="feedback" id="feedback">
+      <h2 class="heading">Give Your <span>Feedback</span></h2>
+
+      <form
+        action="mailto:patelshreyas737@gmail.com"
+        method="post"
+        enctype="text/plain"
+      >
+        <div class="input-box">
+          <input type="text" placeholder="Your Name" />
+          <input type="email" placeholder="Your Email" />
+        </div>
+        <div class="input-box">
+          <input
+            type="text"
+            placeholder="Your Experience (e.g., Excellent, Good, Bad)"
+          />
+          <input type="text" placeholder="Feedback Subject" />
+        </div>
+        <textarea
+          name=""
+          id=""
+          cols="30"
+          rows="10"
+          placeholder="Write your feedback here..."
+        ></textarea>
+        <input type="submit" value="Send Feedback" class="btn" />
+      </form>
+    </section>
+
+
+
+    <!-- Contact Page -->
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact <span>Me</span></h2>
+
+      <form
+        action="mailto:patelshreyas737@gmail.com"
+        method="post"
+        enctype="text/plain"
+      >
+        <div class="input-box">
+          <input type="text" placeholder="Full Name" />
+          <input type="email" placeholder="Email Address" />
+        </div>
+        <div class="input-box">
+          <input type="text" placeholder="Mobile Number" />
+          <input type="text" placeholder="Email Subject" />
+        </div>
+        <textarea
+          name=""
+          id=""
+          cols="30"
+          rows="10"
+          placeholder="Your Message"
+        ></textarea>
+        <input type="submit" value="Submit" class="btn" />
+      </form>
+    </section>
+
+
+
+    
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-text">
+        <p>Copyright &copy; 2024 by @ShreyasPatel | All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+
+    <!-- <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hi, I am</h3>
+            <h1>Shreyas Patel</h1>
+            <h3>I'm a <span>Computer Engineering Student</span></h3>
+        </div>
+        
+    </section>
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="sjp.jpg" alt="Shreyas">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">ABOUT <span>Me</span></h2>
+            <h3>Computer Engineer</h3>
+            <p>Hey there! I'm Shreyas, and this is my corner of the internet. I have intrest Coding and WebDevelopment and I'm excited to share that with you here. My aim is to introduce myself. So, come on in, have a look around, and let's explore together. Can't wait to connect with you!</p>
+        </div>
+    </section>-->
+  </body>
+</html>
